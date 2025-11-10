@@ -1,0 +1,13 @@
+[package]
+name = "js-memory-manage"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "jsmm"
+path = "src/main.rs"
+
+[dependencies]
+clap = { version = "4.5", features = ["derive"] }
+anyhow = "1.0"
+colored = "2.1"
